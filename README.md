@@ -8,7 +8,7 @@ https://github.com/balta2ar/brotab
 <img src="imgs/brotab_list.png">
 
 ## what you need either way:
-<img src="img/brotab_ext.png">
+<img src="imgs/brotab_ext.png">
 
 ## what this does: bruh
 

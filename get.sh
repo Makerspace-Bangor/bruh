@@ -1,7 +1,18 @@
 #!/bin/bash
+: << 'annex0'
+My main use for this script /  repo is getting videos
+./get.sh list.txt # Download and fix videos
+or
+./get.sh          # just  fix the video encoding
 
-if [[ $# -ne 1 || ! -f "$1" ]]; then
-    echo "Usage: $0 <url-list>"
+No dummy file, and no need to carry the original URL list between computers.
+
+annex0
+
+if [[ $# -eq 0 ]]; then
+    set -- /dev/null
+elif [[ $# -ne 1 || ! -f "$1" ]]; then
+    echo "Usage: $0 [url-list]"
     exit 1
 fi
 
